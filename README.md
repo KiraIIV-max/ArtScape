@@ -3,7 +3,6 @@
 
 ArtScape is a comprehensive full-stack digital marketplace designed to connect artists, collectors, and art enthusiasts. The platform facilitates a secure and dynamic bidding environment, enabling artists to showcase their creativity and buyers to participate in real-time auctions.
 
-[🔗 Live Demo](https://react-master-dash.vercel.app)
 
 ---
 ## 📸 Project Preview
